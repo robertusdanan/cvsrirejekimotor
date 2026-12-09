@@ -96,10 +96,9 @@ if (str_starts_with($cleanWa, '0')) {
   <!-- No Rekening - strip lembut di bawah kolom footer -->
   <div class="container footer-bank-wrap">
     <div class="footer-bank">
-      <span class="footer-bank-label">No Rek</span>
-      <span class="footer-bank-name">BCA</span>
-      <span class="footer-bank-number">0487631888</span>
-      <span class="footer-bank-holder">a/n CV Sri Rejeki Motor</span>
+      <p class="footer-bank-label">No Rek</p>
+      <p class="footer-bank-number"><span class="footer-bank-name">BCA</span>0487631888</p>
+      <p class="footer-bank-holder">a/n CV Sri Rejeki Motor</p>
     </div>
   </div>
 

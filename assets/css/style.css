@@ -1090,26 +1090,30 @@ h1, h2 {
 
 
 /* No Rekening - strip lembut di bawah kolom footer */
-.footer-bank-wrap { padding-bottom: 16px; }
-.footer-bank {
-  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px;
-  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07);
-  border-radius: var(--radius-md); padding: 16px 24px;
-}
+/* No Rekening - tipografi rata tengah, tanpa kartu */
+.footer-bank-wrap { padding-bottom: 44px; }
+.footer-bank { text-align: center; }
 .footer-bank-label {
-  font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.18em; color: var(--gold-bright);
+  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.32em; color: var(--gold-bright);
+  margin: 0 0 12px; display: flex; align-items: center; justify-content: center; gap: 16px;
 }
-.footer-bank-name {
-  font-weight: 700; font-size: 0.92rem; color: #FFFFFF;
-  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10);
-  border-radius: var(--radius-sm); padding: 4px 10px;
+.footer-bank-label::before,
+.footer-bank-label::after {
+  content: ''; width: 42px; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(198,161,91,0.6));
+}
+.footer-bank-label::after {
+  background: linear-gradient(90deg, rgba(198,161,91,0.6), transparent);
 }
 .footer-bank-number {
-  font-family: var(--font-mono); font-weight: 600; font-size: 1rem; letter-spacing: 0.06em;
-  color: #FFFFFF;
+  font-family: var(--font-mono); font-weight: 600; font-size: 1.25rem; letter-spacing: 0.14em;
+  color: #FFFFFF; margin: 0 0 8px;
 }
-.footer-bank-holder { font-size: 0.86rem; color: #93A9CC; }
+.footer-bank-name {
+  color: var(--gold-bright); font-size: 0.82rem; letter-spacing: 0.24em; margin-right: 12px;
+}
+.footer-bank-holder { font-size: 0.84rem; color: #93A9CC; margin: 0; }
 .footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.08); background: rgba(0,0,0,0.25);
   padding: 22px 0; font-size: 0.82rem; color: #7E96BC;
@@ -1370,7 +1374,6 @@ h1, h2 {
   .footer-note-wa { max-width: 300px; margin: 0 auto; text-align: left; }
   .footer-stats-bar-wrap { padding-bottom: 32px; }
   .footer-stats-bar { flex-direction: column; align-items: stretch; gap: 10px; padding: 16px 20px; }
-  .footer-bank { flex-direction: column; gap: 8px; padding: 16px 20px; text-align: center; }
   .footer-stats-bar .stats-row + .stats-row { border-left: none; padding-left: 0; margin-left: 0; }
   .hours-row { flex-wrap: wrap; gap: 4px 10px; }
 
