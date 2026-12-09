@@ -1,6 +1,6 @@
 <?php
 $company = cache()->read('company/profile.json') ?? [];
-$pageTitle = 'Tentang Kami | ' . ($company['company_name'] ?? 'CV Sri Rejeki Motor');
+$pageTitle = 'Tentang | ' . ($company['company_name'] ?? 'CV Sri Rejeki Motor');
 $cleanWa = !empty($company['whatsapp']) ? preg_replace('/[^0-9]/', '', $company['whatsapp']) : '';
 if (str_starts_with($cleanWa, '0')) {
     $cleanWa = '62' . substr($cleanWa, 1);
@@ -11,7 +11,7 @@ require __DIR__ . '/../templates/header.php';
 <section class="container page-content reveal">
   <div class="page-header-block">
     <span class="section-eyebrow">Profil &amp; Dedikasi</span>
-    <h1><span class="section-marker"></span>Tentang Kami</h1>
+    <h1><span class="section-marker"></span>Tentang</h1>
     <p class="page-subtitle"><?= e($company['tagline'] ?? 'Pusat Suku Cadang & Onderdil Mobil Terpercaya') ?></p>
   </div>
 
@@ -78,7 +78,7 @@ require __DIR__ . '/../templates/header.php';
 
         <div class="side-cta-wrap">
           <a href="/produk" class="btn btn-primary btn-block">Lihat Katalog Onderdil <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-          <a href="/kontak" class="btn btn-outline btn-block" style="margin-top: 10px;">Hubungi Kami</a>
+          <a href="/kontak" class="btn btn-outline btn-block" style="margin-top: 10px;">Hubungi</a>
         </div>
       </div>
     </div>

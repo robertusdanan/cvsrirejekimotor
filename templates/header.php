@@ -134,7 +134,7 @@ $currentUri = '/' . ltrim($currentUri, '/');
     <nav class="main-nav" id="mainNav">
       <a href="/" class="<?= ($currentUri === '/' || $currentUri === '/index.php') ? 'is-active' : '' ?>">Beranda</a>
       <a href="/produk" class="<?= str_starts_with($currentUri, '/produk') ? 'is-active' : '' ?>">Katalog Produk</a>
-      <a href="/tentang-kami" class="<?= str_starts_with($currentUri, '/tentang-kami') ? 'is-active' : '' ?>">Tentang Kami</a>
+      <a href="/tentang-kami" class="<?= str_starts_with($currentUri, '/tentang-kami') ? 'is-active' : '' ?>">Tentang</a>
       <a href="/kontak" class="<?= str_starts_with($currentUri, '/kontak') ? 'is-active' : '' ?>">Kontak &amp; Lokasi</a>
       <?php if (!empty($company['whatsapp'])): ?>
         <?php
@@ -144,7 +144,7 @@ $currentUri = '/' . ltrim($currentUri, '/');
           }
         ?>
         <a href="https://wa.me/<?= e($cleanWa) ?>" target="_blank" rel="noopener noreferrer" class="nav-cta-wa">
-          <span>WhatsApp Kami</span>
+          <span>WhatsApp</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
       <?php endif; ?>

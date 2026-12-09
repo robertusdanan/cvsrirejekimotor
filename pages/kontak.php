@@ -10,7 +10,7 @@ require __DIR__ . '/../templates/header.php';
 ?>
 <section class="container page-content reveal">
   <div class="page-header-block">
-    <span class="section-eyebrow">Hubungi Kami</span>
+    <span class="section-eyebrow">Hubungi</span>
     <h1><span class="section-marker"></span>Kontak &amp; Lokasi Gerai</h1>
     <p class="page-subtitle">Punya pertanyaan seputar ketersediaan suku cadang atau konsultasi nomor part? Kami siap membantu Anda.</p>
   </div>

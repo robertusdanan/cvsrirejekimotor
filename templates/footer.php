@@ -36,7 +36,7 @@ if (str_starts_with($cleanWa, '0')) {
       <ul class="footer-links">
         <li><a href="/">Beranda Utama</a></li>
         <li><a href="/produk">Katalog Suku Cadang</a></li>
-        <li><a href="/tentang-kami">Profil Tentang Kami</a></li>
+        <li><a href="/tentang-kami">Profil Tentang</a></li>
         <li><a href="/kontak">Kontak &amp; Lokasi Gerai</a></li>
       </ul>
     </div>
@@ -60,9 +60,9 @@ if (str_starts_with($cleanWa, '0')) {
       </p>
     </div>
 
-    <!-- Kolom 4: Hubungi Kami -->
+    <!-- Kolom 4: Hubungi -->
     <div class="footer-col">
-      <h4 class="footer-heading">Hubungi Kami</h4>
+      <h4 class="footer-heading">Hubungi</h4>
       <div class="footer-contact">
         <?php if (!empty($company['address'])): ?>
           <div class="footer-contact-item">
