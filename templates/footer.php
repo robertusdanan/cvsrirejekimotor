@@ -32,7 +32,7 @@ if (str_starts_with($cleanWa, '0')) {
 
     <!-- Kolom 2: Navigasi Cepat -->
     <div class="footer-col">
-      <h4 class="footer-heading">Navigasi Utama</h4>
+      <h4 class="footer-heading">Navigasi</h4>
       <ul class="footer-links">
         <li><a href="/">Beranda Utama</a></li>
         <li><a href="/produk">Katalog Suku Cadang</a></li>
