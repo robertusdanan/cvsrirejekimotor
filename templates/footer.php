@@ -100,13 +100,23 @@ $brandTitle = strpos($brandName, ' Motor') !== false
         <?php endif; ?>
       </div>
     </div>
-    <!-- Follow Us: Instagram (di bawah Navigasi & Jam Operasional) -->
-    <div class="footer-follow">
-      <span class="footer-follow-label">Follow Us</span>
-      <a href="https://www.instagram.com/cv.srirejekimotor" target="_blank" rel="noopener noreferrer" class="footer-follow-link">
-        <img src="/assets/img/instagram.webp" alt="Instagram" class="footer-follow-logo" width="28" height="28">
-        <span>@cv.srirejekimotor</span>
-      </a>
+    <!-- Baris 2: Follow Us (kiri) + Kartu BCA (kanan) -->
+    <div class="footer-mid">
+      <div class="footer-follow">
+        <span class="footer-follow-label">Follow Us</span>
+        <a href="https://www.instagram.com/cv.srirejekimotor" target="_blank" rel="noopener noreferrer" class="footer-follow-link">
+          <img src="/assets/img/instagram.webp" alt="Instagram" class="footer-follow-logo" width="28" height="28">
+          <span>@cv.srirejekimotor</span>
+        </a>
+      </div>
+      <div class="footer-pay">
+        <span class="footer-pay-logo"><img src="/assets/img/bca.webp" alt="BCA" class="footer-pay-logo-img"></span>
+        <span class="footer-pay-text">
+          <span class="footer-pay-label">Nomor Rekening</span>
+          <span class="footer-pay-number">0487631888</span>
+          <span class="footer-pay-holder">a/n CV Sri Rejeki Motor</span>
+        </span>
+      </div>
     </div>
   </div>
 
@@ -129,14 +139,6 @@ $brandTitle = strpos($brandName, ' Motor') !== false
     <div class="container footer-bottom-inner">
       <div class="copyright">
         &copy; <?= date('Y') ?> <?= e($company['company_name'] ?? 'CV Sri Rejeki Motor') ?>. Hak Cipta Dilindungi.
-      </div>
-      <div class="footer-pay">
-      <span class="footer-pay-logo"><img src="/assets/img/bca.webp" alt="BCA" class="footer-pay-logo-img"></span>
-        <span class="footer-pay-text">
-          <span class="footer-pay-label">Nomor Rekening</span>
-          <span class="footer-pay-number">0487631888</span>
-          <span class="footer-pay-holder">a/n CV Sri Rejeki Motor</span>
-        </span>
       </div>
     </div>
   </div>
