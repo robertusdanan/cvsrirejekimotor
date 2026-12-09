@@ -1091,24 +1091,18 @@ h1, h2 {
 
 /* No Rekening - strip lembut di bawah kolom footer */
 /* No Rekening - tipografi rata tengah, tanpa kartu */
-.footer-bank-wrap { padding-bottom: 44px; }
-.footer-bank { text-align: center; }
+/* No Rekening - satu baris penuh di desktop, menumpuk rata tengah di mobile */
+.footer-bank-wrap { padding-bottom: 28px; }
+.footer-bank {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 16px 32px;
+}
 .footer-bank-label {
   font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.32em; color: var(--gold-bright);
-  margin: 0 0 12px; display: flex; align-items: center; justify-content: center; gap: 16px;
-}
-.footer-bank-label::before,
-.footer-bank-label::after {
-  content: ''; width: 42px; height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(198,161,91,0.6));
-}
-.footer-bank-label::after {
-  background: linear-gradient(90deg, rgba(198,161,91,0.6), transparent);
+  text-transform: uppercase; letter-spacing: 0.32em; color: var(--gold-bright); margin: 0;
 }
 .footer-bank-number {
-  font-family: var(--font-mono); font-weight: 600; font-size: 1.25rem; letter-spacing: 0.14em;
-  color: #FFFFFF; margin: 0 0 8px;
+  font-family: var(--font-mono); font-weight: 600; font-size: 1.1rem; letter-spacing: 0.12em;
+  color: #FFFFFF; margin: 0;
 }
 .footer-bank-name {
   color: var(--gold-bright); font-size: 0.82rem; letter-spacing: 0.24em; margin-right: 12px;
@@ -1374,6 +1368,7 @@ h1, h2 {
   .footer-note-wa { max-width: 300px; margin: 0 auto; text-align: left; }
   .footer-stats-bar-wrap { padding-bottom: 32px; }
   .footer-stats-bar { flex-direction: column; align-items: stretch; gap: 10px; padding: 16px 20px; }
+  .footer-bank { flex-direction: column; align-items: center; gap: 6px; text-align: center; }
   .footer-stats-bar .stats-row + .stats-row { border-left: none; padding-left: 0; margin-left: 0; }
   .hours-row { flex-wrap: wrap; gap: 4px 10px; }
 
