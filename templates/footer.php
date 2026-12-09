@@ -5,6 +5,12 @@ $cleanWa = !empty($company['whatsapp']) ? preg_replace('/[^0-9]/', '', $company[
 if (str_starts_with($cleanWa, '0')) {
     $cleanWa = '62' . substr($cleanWa, 1);
 }
+$waDisplay = '';
+if (!empty($company['whatsapp'])) {
+    $waDigits = preg_replace('/[^0-9]/', '', $company['whatsapp']);
+    if (str_starts_with($waDigits, '62')) { $waDigits = '0' . substr($waDigits, 2); }
+    $waDisplay = implode('-', str_split($waDigits, 4));
+}
 $brandName = $company['company_name'] ?? 'CV Sri Rejeki Motor';
 $brandTitle = strpos($brandName, ' Motor') !== false
     ? str_replace(' Motor', ' <span class="footer-brand-accent">Motor</span>', e($brandName))
@@ -77,7 +83,7 @@ $brandTitle = strpos($brandName, ' Motor') !== false
         <?php if (!empty($company['whatsapp'])): ?>
           <div class="footer-contact-item">
             <span class="footer-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
-            <a href="https://wa.me/<?= e($cleanWa) ?>" target="_blank" rel="noopener noreferrer">WhatsApp: <?= e($company['whatsapp']) ?></a>
+            <a href="https://wa.me/<?= e($cleanWa) ?>" target="_blank" rel="noopener noreferrer">WhatsApp: <?= e($waDisplay) ?></a>
           </div>
         <?php endif; ?>
         <?php if (!empty($company['phone'])): ?>
@@ -93,6 +99,14 @@ $brandTitle = strpos($brandName, ' Motor') !== false
           </div>
         <?php endif; ?>
       </div>
+    </div>
+    <!-- Follow Us: Instagram (di bawah Navigasi & Jam Operasional) -->
+    <div class="footer-follow">
+      <span class="footer-follow-label">Follow Us</span>
+      <a href="https://www.instagram.com/cv.srirejekimotor" target="_blank" rel="noopener noreferrer" class="footer-follow-link">
+        <img src="/assets/img/instagram.webp" alt="Instagram" class="footer-follow-logo" width="28" height="28">
+        <span>@cv.srirejekimotor</span>
+      </a>
     </div>
   </div>
 
@@ -117,7 +131,7 @@ $brandTitle = strpos($brandName, ' Motor') !== false
         &copy; <?= date('Y') ?> <?= e($company['company_name'] ?? 'CV Sri Rejeki Motor') ?>. Hak Cipta Dilindungi.
       </div>
       <div class="footer-pay">
-        <span class="footer-pay-logo">BCA</span>
+      <span class="footer-pay-logo"><img src="/assets/img/bca.webp" alt="BCA" class="footer-pay-logo-img"></span>
         <span class="footer-pay-text">
           <span class="footer-pay-label">Nomor Rekening</span>
           <span class="footer-pay-number">0487631888</span>
