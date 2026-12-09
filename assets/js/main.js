@@ -335,4 +335,16 @@
   window.addEventListener('resize', fitAllFilterInputs);
   window.addEventListener('load', fitAllFilterInputs);
   applyMobilePlaceholders();
+
+  /* ------ Tombol WA mengambang: sembunyi halus saat footer terlihat ------ */
+  /* Saat pengunjung sudah sampai di bagian footer, tombol "Konsultasi Onderdil"
+     memudar halus (class .is-hidden) supaya tidak menutupi kartu BCA di bar bawah. */
+  var waFloat = document.querySelector('.floating-wa');
+  var siteFooter = document.querySelector('.site-footer');
+  if (waFloat && siteFooter && 'IntersectionObserver' in window) {
+    var waObserver = new IntersectionObserver(function (entries) {
+      waFloat.classList.toggle('is-hidden', entries[0].isIntersecting);
+    }, { threshold: 0.02 });
+    waObserver.observe(siteFooter);
+  }
 })();

@@ -1109,21 +1109,6 @@ h1, h2 {
 }
 .footer-address { font-size: 0.88rem; line-height: 1.7; color: #B9CBE4; margin: 0; }
 
-/* Follow Us */
-.footer-social-wrap { padding-bottom: 36px; }
-.footer-social {
-  display: flex; align-items: center; justify-content: center; gap: 18px;
-}
-.footer-social-line { flex: 1; height: 1px; background: rgba(255,255,255,0.14); }
-.footer-social-label { color: #FFFFFF; font-weight: 600; font-size: 0.95rem; white-space: nowrap; }
-.footer-social-btn {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
-  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
-  color: #B9CBE4; transition: all 0.2s ease;
-}
-.footer-social-btn:hover { background: #25D366; border-color: #25D366; color: #FFFFFF; transform: translateY(-2px); }
-
 /* Kartu bayar BCA di bar bawah */
 .footer-pay {
   display: flex; align-items: center; gap: 14px;
@@ -1162,12 +1147,16 @@ h1, h2 {
   background: #25D366; color: #06281A; padding: 13px 22px; min-height: 52px;
   border-radius: var(--radius-pill); font-weight: 700; font-size: 0.9rem;
   box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45);
-  transition: all 0.25s ease; border: 2px solid rgba(255, 255, 255, 0.85);
+  transition: all 0.4s ease; border: 2px solid rgba(255, 255, 255, 0.85);
 }
 .floating-wa-icon { display: inline-flex; align-items: center; }
 .floating-wa:hover {
   background: #4BE07F; transform: translateY(-3px) scale(1.02);
   box-shadow: 0 12px 32px rgba(37, 211, 102, 0.6);
+}
+.floating-wa.is-hidden {
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transform: translateY(16px);
 }
 
 /* ================================================================
@@ -1492,7 +1481,6 @@ h1, h2 {
   .contact-cards-grid { grid-template-columns: 1fr; }
 
   .footer-col { padding: 24px 0; }
-  .footer-bottom { padding-bottom: 90px; } /* copyright harus bersih dari tombol WA fixed (20-72px) */
   .map-embed { aspect-ratio: 4/3; }
 
   .marketplace-buttons { flex-direction: column; }

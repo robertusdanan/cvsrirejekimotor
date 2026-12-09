@@ -96,20 +96,6 @@ $brandTitle = strpos($brandName, ' Motor') !== false
     </div>
   </div>
 
-  <!-- Follow Us -->
-  <?php if (!empty($cleanWa)): ?>
-  <div class="container footer-social-wrap">
-    <div class="footer-social">
-      <span class="footer-social-line" aria-hidden="true"></span>
-      <span class="footer-social-label">Follow Us</span>
-      <a href="https://wa.me/<?= e($cleanWa) ?>" class="footer-social-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-      </a>
-      <span class="footer-social-line" aria-hidden="true"></span>
-    </div>
-  </div>
-  <?php endif; ?>
-
   <!-- Statistik Pengunjung - bar lebar penuh di bawah kolom (tanpa judul) -->
   <div class="container footer-stats-bar-wrap">
     <div class="footer-stats-bar">
