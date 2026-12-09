@@ -91,10 +91,7 @@ if (str_starts_with($cleanWa, '0')) {
       </div>
     </div>
 
-  </div>
-
-  <!-- No Rekening - strip lembut di bawah kolom footer -->
-  <div class="container footer-bank-wrap">
+    <!-- No Rekening - di bawah kolom Navigasi/Jam/Hubungi -->
     <div class="footer-bank">
       <p class="footer-bank-label">No Rek</p>
       <p class="footer-bank-number"><span class="footer-bank-name">BCA</span>0487631888</p>

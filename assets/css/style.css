@@ -1091,9 +1091,9 @@ h1, h2 {
 
 /* No Rekening - strip lembut di bawah kolom footer */
 /* No Rekening - tipografi rata tengah, tanpa kartu */
-/* No Rekening - satu baris penuh di desktop, menumpuk rata tengah di mobile */
-.footer-bank-wrap { padding-bottom: 28px; }
+/* No Rekening - menempel di bawah kolom Navigasi/Jam/Hubungi */
 .footer-bank {
+  grid-column: 2 / 5; grid-row: 1; align-self: end;
   display: flex; align-items: baseline; justify-content: space-between; gap: 16px 32px;
 }
 .footer-bank-label {
@@ -1368,7 +1368,7 @@ h1, h2 {
   .footer-note-wa { max-width: 300px; margin: 0 auto; text-align: left; }
   .footer-stats-bar-wrap { padding-bottom: 32px; }
   .footer-stats-bar { flex-direction: column; align-items: stretch; gap: 10px; padding: 16px 20px; }
-  .footer-bank { flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+  .footer-bank { grid-column: 1; grid-row: auto; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 28px 0 32px; }
   .footer-stats-bar .stats-row + .stats-row { border-left: none; padding-left: 0; margin-left: 0; }
   .hours-row { flex-wrap: wrap; gap: 4px 10px; }
 
