@@ -93,6 +93,16 @@ if (str_starts_with($cleanWa, '0')) {
 
   </div>
 
+  <!-- No Rekening - strip lembut di bawah kolom footer -->
+  <div class="container footer-bank-wrap">
+    <div class="footer-bank">
+      <span class="footer-bank-label">No Rek</span>
+      <span class="footer-bank-name">BCA</span>
+      <span class="footer-bank-number">0487631888</span>
+      <span class="footer-bank-holder">a/n CV Sri Rejeki Motor</span>
+    </div>
+  </div>
+
   <!-- Statistik Pengunjung - bar lebar penuh di bawah kolom (tanpa judul) -->
   <div class="container footer-stats-bar-wrap">
     <div class="footer-stats-bar">
