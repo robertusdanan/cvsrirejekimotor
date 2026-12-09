@@ -987,7 +987,11 @@ h1, h2 {
    FOOTER (Navy Blue, 5 kolom — logo putih)
    ================================================================ */
 .site-footer {
-  background: var(--navy); color: #C7D6EC;
+  background:
+    radial-gradient(640px 320px at 0% 0%, rgba(91,155,213,0.14), transparent 62%),
+    radial-gradient(720px 360px at 100% 100%, rgba(91,155,213,0.12), transparent 62%),
+    var(--navy);
+  color: #C7D6EC;
   padding: 72px 0 0; margin-top: 96px;
   border-top: 1px solid rgba(255, 255, 255, 0.10);
   position: relative; z-index: 10;
@@ -998,10 +1002,9 @@ h1, h2 {
 }
 .footer-inner {
   display: grid; grid-template-columns: 1.25fr 0.75fr 1.35fr 1.25fr;
-  column-gap: 40px; row-gap: 20px; padding-bottom: 52px;
+  gap: 40px; padding-bottom: 52px;
 }
 .footer-col { min-width: 0; }
-.footer-col-brand { grid-row: 1 / 3; }
 .footer-brand-header {
   margin-bottom: 16px;
 }
@@ -1029,17 +1032,21 @@ h1, h2 {
 }
 .trust-pill {
   display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem; color: #B9CBE4;
-  background: rgba(255,255,255,0.04); padding: 7px 12px; border-radius: var(--radius-sm);
+  background: rgba(91,155,213,0.14); padding: 7px 14px; border-radius: 999px;
   border: 1px solid rgba(255,255,255,0.06); width: fit-content; line-height: 1.35;
 }
-.trust-pill svg { color: var(--gold-bright); flex-shrink: 0; margin-top: 1px; }
+.trust-pill svg { color: #5B9BD5; flex-shrink: 0; margin-top: 1px; }
 
 .footer-heading {
-  font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.18em; color: var(--gold-bright);
-  margin: 0 0 20px; padding-bottom: 10px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-  display: inline-block;
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.05rem; font-weight: 700; color: #FFFFFF;
+  margin: 0 0 20px;
+}
+.footer-heading svg { color: #5B9BD5; flex-shrink: 0; }
+.footer-brand-accent { color: #5B9BD5; }
+.footer-brand-rule {
+  display: block; width: 44px; height: 3px; background: #5B9BD5;
+  border-radius: 2px; margin: 0 0 18px;
 }
 .footer-links { list-style: none; padding: 0; margin: 0; }
 .footer-links li { margin-bottom: 11px; }
@@ -1048,10 +1055,11 @@ h1, h2 {
   display: inline-flex; align-items: center; gap: 6px;
 }
 .footer-links a:hover { color: #FFFFFF; transform: translateX(3px); }
+.footer-links a svg { color: #5B9BD5; flex-shrink: 0; }
 
 .footer-hours-box {
-  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07);
-  border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 14px;
+  background: rgba(91,155,213,0.08); border: 1px solid rgba(91,155,213,0.20);
+  border-radius: 20px; padding: 20px;
 }
 .hours-row {
   display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; margin: 0 0 8px;
@@ -1059,9 +1067,12 @@ h1, h2 {
 .hours-row:last-child { margin-bottom: 0; }
 .hours-day { color: #93A9CC; white-space: nowrap; }
 .hours-time { color: #FFFFFF; font-family: var(--font-mono); font-weight: 600; font-size: 0.78rem; white-space: nowrap; }
+.hours-day svg { color: #5B9BD5; margin-right: 8px; vertical-align: -2px; }
 .footer-note-wa {
   display: flex; gap: 8px; align-items: flex-start; font-size: 0.78rem; color: #93A9CC; line-height: 1.5;
+  border-top: 1px solid rgba(255,255,255,0.10); padding-top: 14px; margin-top: 14px;
 }
+.footer-note-wa svg { color: #22C55E; flex-shrink: 0; margin-top: 2px; }
 .footer-note-wa svg { color: #25D366; flex-shrink: 0; margin-top: 2px; }
 
 .footer-contact { display: flex; flex-direction: column; gap: 13px; }
@@ -1092,23 +1103,49 @@ h1, h2 {
 
 /* No Rekening - strip lembut di bawah kolom footer */
 /* No Rekening - tipografi rata tengah, tanpa kartu */
-/* No Rekening - menempel di bawah kolom Navigasi/Jam/Hubungi */
-.footer-bank {
-  grid-column: 2 / 5; grid-row: 2;
-  display: flex; align-items: baseline; justify-content: space-between; gap: 16px 32px;
+/* Pemisah Alamat / Hubungi di kolom 4 */
+.footer-col-rule {
+  display: block; height: 1px; background: rgba(255,255,255,0.10); margin: 18px 0;
 }
-.footer-bank-label {
-  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.32em; color: var(--gold-bright); margin: 0;
+.footer-address { font-size: 0.88rem; line-height: 1.7; color: #B9CBE4; margin: 0; }
+
+/* Follow Us */
+.footer-social-wrap { padding-bottom: 36px; }
+.footer-social {
+  display: flex; align-items: center; justify-content: center; gap: 18px;
 }
-.footer-bank-number {
-  font-family: var(--font-mono); font-weight: 600; font-size: 1.1rem; letter-spacing: 0.12em;
-  color: #FFFFFF; margin: 0;
+.footer-social-line { flex: 1; height: 1px; background: rgba(255,255,255,0.14); }
+.footer-social-label { color: #FFFFFF; font-weight: 600; font-size: 0.95rem; white-space: nowrap; }
+.footer-social-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+  color: #B9CBE4; transition: all 0.2s ease;
 }
-.footer-bank-name {
-  color: var(--gold-bright); font-size: 0.82rem; letter-spacing: 0.24em; margin-right: 12px;
+.footer-social-btn:hover { background: #25D366; border-color: #25D366; color: #FFFFFF; transform: translateY(-2px); }
+
+/* Kartu bayar BCA di bar bawah */
+.footer-pay {
+  display: flex; align-items: center; gap: 14px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 14px; padding: 10px 16px;
 }
-.footer-bank-holder { font-size: 0.84rem; color: #93A9CC; margin: 0; }
+.footer-pay-logo {
+  background: #FFFFFF; color: #0060AF; font-weight: 800; font-style: italic;
+  font-size: 1rem; letter-spacing: 0.02em; border-radius: 8px; padding: 7px 10px;
+  display: inline-flex; align-items: center; line-height: 1;
+}
+.footer-pay-text { display: flex; flex-direction: column; gap: 1px; }
+.footer-pay-label {
+  font-family: var(--font-mono); font-size: 0.68rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.18em; color: #5B9BD5;
+}
+.footer-pay-number {
+  font-family: var(--font-mono); font-weight: 700; font-size: 1.02rem;
+  letter-spacing: 0.08em; color: #FFFFFF;
+}
+.footer-pay-holder { font-size: 0.78rem; color: #93A9CC; }
+
 .footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.08); background: rgba(0,0,0,0.25);
   padding: 22px 0; font-size: 0.82rem; color: #7E96BC;
@@ -1348,13 +1385,13 @@ h1, h2 {
   }
   .footer-col:first-child { padding-top: 0; }
   .footer-col:last-child { border-bottom: none; padding-bottom: 32px; }
-  .footer-col-brand { grid-row: auto; }
 
   .footer-brand-header {
     flex-direction: column; align-items: center; margin-bottom: 14px;
   }
   .footer-brand-text { display: flex; flex-direction: column; align-items: center; }
   .footer-desc { max-width: 360px; margin-left: auto; margin-right: auto; }
+  .footer-brand-rule { margin-left: auto; margin-right: auto; }
 
   .footer-badge-trust { align-items: center; gap: 8px; }
   .trust-pill {
@@ -1362,7 +1399,7 @@ h1, h2 {
     align-items: center; justify-content: center;
   }
 
-  .footer-heading { display: block; text-align: center; }
+  .footer-heading { display: flex; justify-content: center; text-align: center; }
   .footer-links { display: inline-flex; flex-direction: column; align-items: center; }
   .footer-links a { justify-content: center; }
 
@@ -1370,7 +1407,6 @@ h1, h2 {
   .footer-note-wa { max-width: 300px; margin: 0 auto; text-align: left; }
   .footer-stats-bar-wrap { padding-bottom: 32px; }
   .footer-stats-bar { flex-direction: column; align-items: stretch; gap: 10px; padding: 16px 20px; }
-  .footer-bank { grid-column: 1; grid-row: auto; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 28px 0 32px; }
   .footer-stats-bar .stats-row + .stats-row { border-left: none; padding-left: 0; margin-left: 0; }
   .hours-row { flex-wrap: wrap; gap: 4px 10px; }
 
@@ -1379,7 +1415,7 @@ h1, h2 {
     max-width: 300px; margin: 0 auto; text-align: left;
   }
 
-  .footer-bottom-inner { flex-direction: column; text-align: center; gap: 14px; }
+  .footer-bottom-inner { flex-direction: column; align-items: center; text-align: center; gap: 14px; }
 }
 
 /* ---------- Tablet menengah (<=768px) ---------- */

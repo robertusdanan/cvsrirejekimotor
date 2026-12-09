@@ -5,6 +5,10 @@ $cleanWa = !empty($company['whatsapp']) ? preg_replace('/[^0-9]/', '', $company[
 if (str_starts_with($cleanWa, '0')) {
     $cleanWa = '62' . substr($cleanWa, 1);
 }
+$brandName = $company['company_name'] ?? 'CV Sri Rejeki Motor';
+$brandTitle = strpos($brandName, ' Motor') !== false
+    ? str_replace(' Motor', ' <span class="footer-brand-accent">Motor</span>', e($brandName))
+    : e($brandName);
 ?>
 <footer class="site-footer">
   <div class="container footer-inner">
@@ -18,58 +22,58 @@ if (str_starts_with($cleanWa, '0')) {
           </a>
         <?php endif; ?>
         <div class="footer-brand-text">
-          <strong class="footer-brand-title"><?= e($company['company_name'] ?? 'CV Sri Rejeki Motor') ?></strong>
+          <strong class="footer-brand-title"><?= $brandTitle ?></strong>
         </div>
       </div>
       <p class="footer-desc">
         <?= e(mb_strimwidth($company['description'] ?? 'Menyediakan aneka suku cadang dan onderdil mobil berkualitas tinggi untuk berbagai tipe kendaraan pribadi, komersial, dan armada.', 0, 160, '...')) ?>
       </p>
+      <span class="footer-brand-rule" aria-hidden="true"></span>
       <div class="footer-badge-trust">
         <span class="trust-pill"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Produk Original &amp; OEM</span>
         <span class="trust-pill"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Layanan Kirim Seluruh Indonesia</span>
       </div>
     </div>
 
-    <!-- Kolom 2: Navigasi Cepat -->
+    <!-- Kolom 2: Navigasi -->
     <div class="footer-col">
-      <h4 class="footer-heading">Navigasi</h4>
+      <h4 class="footer-heading"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Navigasi</h4>
       <ul class="footer-links">
-        <li><a href="/">Beranda Utama</a></li>
-        <li><a href="/produk">Katalog Suku Cadang</a></li>
-        <li><a href="/tentang-kami">Profil Tentang</a></li>
-        <li><a href="/kontak">Kontak &amp; Lokasi Gerai</a></li>
+        <li><a href="/"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>Beranda Utama</a></li>
+        <li><a href="/produk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>Katalog Suku Cadang</a></li>
+        <li><a href="/tentang-kami"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>Profil Tentang</a></li>
+        <li><a href="/kontak"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>Kontak &amp; Lokasi Gerai</a></li>
       </ul>
     </div>
 
-    <!-- Kolom 3: Layanan & Jam Operasional -->
+    <!-- Kolom 3: Jam Operasional -->
     <div class="footer-col">
-      <h4 class="footer-heading">Jam Operasional</h4>
+      <h4 class="footer-heading"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>Jam Operasional</h4>
       <div class="footer-hours-box">
         <p class="hours-row">
-          <span class="hours-day">Senin - Sabtu</span>
+          <span class="hours-day"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Senin - Sabtu</span>
           <span class="hours-time">08.00 - 17.00 WIB</span>
         </p>
         <p class="hours-row">
           <span class="hours-day">Minggu &amp; Libur</span>
           <span class="hours-time">Tutup / Chat WA</span>
         </p>
+        <p class="footer-note-wa">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Konsultasi via WhatsApp tersedia di luar jam operasional toko fisik.
+        </p>
       </div>
-      <p class="footer-note-wa">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-        Konsultasi via WhatsApp tersedia di luar jam operasional toko fisik.
-      </p>
     </div>
 
-    <!-- Kolom 4: Hubungi -->
+    <!-- Kolom 4: Alamat & Hubungi -->
     <div class="footer-col">
-      <h4 class="footer-heading">Hubungi</h4>
+      <h4 class="footer-heading"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Alamat Kami</h4>
+      <?php if (!empty($company['address'])): ?>
+        <p class="footer-address"><?= e($company['address']) ?></p>
+      <?php endif; ?>
+      <span class="footer-col-rule" aria-hidden="true"></span>
+      <h4 class="footer-heading"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>Hubungi Kami</h4>
       <div class="footer-contact">
-        <?php if (!empty($company['address'])): ?>
-          <div class="footer-contact-item">
-            <span class="footer-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-            <span><?= e($company['address']) ?></span>
-          </div>
-        <?php endif; ?>
         <?php if (!empty($company['whatsapp'])): ?>
           <div class="footer-contact-item">
             <span class="footer-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
@@ -90,14 +94,21 @@ if (str_starts_with($cleanWa, '0')) {
         <?php endif; ?>
       </div>
     </div>
+  </div>
 
-    <!-- No Rekening - di bawah kolom Navigasi/Jam/Hubungi -->
-    <div class="footer-bank">
-      <p class="footer-bank-label">No Rek</p>
-      <p class="footer-bank-number"><span class="footer-bank-name">BCA</span>0487631888</p>
-      <p class="footer-bank-holder">a/n CV Sri Rejeki Motor</p>
+  <!-- Follow Us -->
+  <?php if (!empty($cleanWa)): ?>
+  <div class="container footer-social-wrap">
+    <div class="footer-social">
+      <span class="footer-social-line" aria-hidden="true"></span>
+      <span class="footer-social-label">Follow Us</span>
+      <a href="https://wa.me/<?= e($cleanWa) ?>" class="footer-social-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </a>
+      <span class="footer-social-line" aria-hidden="true"></span>
     </div>
   </div>
+  <?php endif; ?>
 
   <!-- Statistik Pengunjung - bar lebar penuh di bawah kolom (tanpa judul) -->
   <div class="container footer-stats-bar-wrap">
@@ -118,6 +129,14 @@ if (str_starts_with($cleanWa, '0')) {
     <div class="container footer-bottom-inner">
       <div class="copyright">
         &copy; <?= date('Y') ?> <?= e($company['company_name'] ?? 'CV Sri Rejeki Motor') ?>. Hak Cipta Dilindungi.
+      </div>
+      <div class="footer-pay">
+        <span class="footer-pay-logo">BCA</span>
+        <span class="footer-pay-text">
+          <span class="footer-pay-label">Nomor Rekening</span>
+          <span class="footer-pay-number">0487631888</span>
+          <span class="footer-pay-holder">a/n CV Sri Rejeki Motor</span>
+        </span>
       </div>
     </div>
   </div>
